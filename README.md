@@ -44,32 +44,6 @@ pytest
 Application status lifecycle: `not_started → in_progress → completed`
 Evaluation status lifecycle: `queued → scored | failed | needs_person`
 
-### API Endpoints (prefix `/api/v1`)
-
-| Verb | Path | Purpose |
-|---|---|---|
-| POST | `/role/` | Create role |
-| GET | `/role/` | List roles |
-| PATCH | `/role/{id}` | Update role |
-| DELETE | `/role/{id}` | Delete role |
-| POST | `/candidates/` | Create candidate |
-| GET | `/candidates/` | List candidates |
-| PATCH | `/candidates/{id}` | Update candidate |
-| DELETE | `/candidates/{id}` | Delete candidate |
-| POST | `/questions/` | Create question |
-| GET | `/questions/` | List questions (filter by `role_id`) |
-| PATCH | `/questions/{id}` | Update question |
-| DELETE | `/questions/{id}` | Delete question |
-| POST | `/applications/generate-link` | Create application + invitation token |
-| GET | `/applications/candidate/{token}` | Get candidate session (questions, progress) |
-| POST | `/applications/candidate/{token}/start` | Flip status to in_progress |
-| POST | `/answers/candidate/{token}` | Submit an answer |
-| GET | `/answers/application/{id}` | List answers for an application |
-| POST | `/evaluations/` | Queue an evaluation for an answer |
-| POST | `/evaluations/{id}/ai-result` | Record AI score (1-4) |
-| POST | `/evaluations/{id}/mark-failed` | Mark evaluation failed |
-| PATCH | `/evaluations/{id}` | Override final_score / status |
-
 ### Answer → Score Flow
 
 ```
